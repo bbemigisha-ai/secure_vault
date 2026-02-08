@@ -1,0 +1,46 @@
+Vault Monitoring Report
+=======================
+
+File: keys.txt
+Size: 25 bytes
+Last Modified: 2026-02-07 15:28:20.754329035 -0800 
+Permissions: 641
+
+File: logs.txt
+Size: 64 bytes
+Last Modified: 2026-02-08 11:52:12.757118542 -0800 
+Permissions: 644
+
+File: secrets.txt
+Size: 36 bytes
+Last Modified: 2026-02-08 11:52:09.493104733 -0800 
+Permissions: 640
+
+File: vault_monitor.sh
+Size: 628 bytes
+Last Modified: 2026-02-08 12:06:42.988715203 -0800 
+Permissions: 755
+SECURITY RISK DETECTED
+
+File: vault_ops.sh
+Size: 924 bytes
+Last Modified: 2026-02-08 11:51:01.632816760 -0800 
+Permissions: 755
+SECURITY RISK DETECTED
+
+File: vault_permissions.sh
+Size: 889 bytes
+Last Modified: 2026-02-08 11:30:35.727437770 -0800 
+Permissions: 755
+SECURITY RISK DETECTED
+
+File: vault_report.txt
+Size: 747 bytes
+Last Modified: 2026-02-08 12:07:38.660942104 -0800 
+Permissions: 644
+
+File: vault_setup.sh
+Size: 295 bytes
+Last Modified: 2026-02-07 15:27:44.018159035 -0800 
+Permissions: 755
+SECURITY RISK DETECTED
